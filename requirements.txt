@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+yfinance
+prophet
+statsmodels
+sqlalchemy
+sqlite-utils
+jupyter
